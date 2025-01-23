@@ -8,7 +8,7 @@ This project focuses on designing a high-precision CMOS temperature sensor for I
 
 ### Results 
 PLOT 1 : VPTAT V/S Temp(Celsius)
-![vout_slope_ptat (1)-1](https://github.com/user-attachments/assets/5f243556-f553-4d20-925c-e28883b534b9)
+<img src=![vout_slope_ptat (1)-1](https://github.com/user-attachments/assets/5f243556-f553-4d20-925c-e28883b534b9) width="300" height ="200"
 
 PLOT 2 :Startup Circuit
 ![p@all (1) (1)-1](https://github.com/user-attachments/assets/57882000-db91-47f3-bafc-ef2aaba40618)
