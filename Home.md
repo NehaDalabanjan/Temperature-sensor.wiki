@@ -7,9 +7,9 @@ This project focuses on designing a high-precision CMOS temperature sensor for I
 ![teck](https://github.com/user-attachments/assets/121dd9f8-0c05-43f8-a81c-002fd428cbea)
 
 ### Results 
-* PLOT 1 : VPTAT V/S Temp(Celsius)across process corners(tt,ff,ss):                               
+###  PLOT 1 : VPTAT V/S Temp(Celsius)across process corners(tt,ff,ss):                               
 ![te2](https://github.com/user-attachments/assets/d3c90ef4-8446-48e5-aeff-98d56a3da0f9)    
-* PLOT 2 :Startup Circuit
+### PLOT 2 :Startup Circuit
 ![te1](https://github.com/user-attachments/assets/ce122eea-2f77-41ea-a092-bd3125d11289)
 
 
