@@ -3,7 +3,7 @@ This project focuses on designing a high-precision CMOS temperature sensor for I
 
 ## [1]Self biased BGR with startup circuit in 180nm spectra 
 ###  BGR Circuit Design
-<img src="https://github.com/NehaDalabanjan/Temperature-sensor/blob/main/WhatsApp%20Image%202025-01-23%20at%202.11.51%20PM.jpeg" width="100" height="50">
+<img src="https://github.com/NehaDalabanjan/Temperature-sensor/blob/main/WhatsApp%20Image%202025-01-23%20at%202.11.51%20PM.jpeg" width="500" height="250">
 
 
 ### Results 
