@@ -8,12 +8,12 @@ This project focuses on designing a high-precision CMOS temperature sensor for I
 
 ### Results 
 PLOT 1 : VPTAT V/S Temp(Celsius)
-<img src=![vout_slope_ptat (1)-1](https://github.com/user-attachments/assets/5f243556-f553-4d20-925c-e28883b534b9) width="300" height ="200">
+<img src="" width="500" height ="250">
 
 PLOT 2 :Startup Circuit
-![p@all (1) (1)-1](https://github.com/user-attachments/assets/57882000-db91-47f3-bafc-ef2aaba40618)
+<img src=""width="500" height ="250">
 
 PLOT 3: VPTAT across process corners(tt,ff,ss): 
-![ffttss-1](https://github.com/user-attachments/assets/52357f46-f46e-4db9-94a0-f9c4d4774bd0)
+<img src="" width="500" height ="250">
 
 
