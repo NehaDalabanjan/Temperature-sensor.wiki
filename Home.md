@@ -12,7 +12,7 @@ This project focuses on designing a high-precision CMOS temperature sensor for I
 ### PLOT 2 :Startup Circuit
 ![te1](https://github.com/user-attachments/assets/ce122eea-2f77-41ea-a092-bd3125d11289)
 
-##[2]SAR ADC :Used as counter .It provides a 10 bit digital output that is directly proportional to the temperature.
+## [2]SAR ADC :Used as counter .It provides a 10 bit digital output that is directly proportional to the temperature.
 ### This architecture of ADC was chosen as it has low power consumption and compact size.
 ![adc_sar](https://github.com/user-attachments/assets/45fab4c2-2e99-4c8a-a1dd-7874cc4cf7a9)
 
